@@ -1,0 +1,13 @@
+{
+  "gameTitle": "Gato Bahía",
+  "canvas": {
+    "width": 900,
+    "height": 520
+  },
+  "durationMs": 180000,
+  "controls": [
+    "Space",
+    "ArrowUp",
+    "Pointer"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Servidor local del juego",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"http.server",
+				"8000",
+				"--directory",
+				"C:\\Users\\carlo\\Desktop\\juegojs"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
